@@ -94,3 +94,24 @@ The [milestone map](MILESTONES.md) explains the path from this example to
 the general reasoning. For the distinction between shortest repeated
 schedules and performance at a prescribed error, see the
 [accuracy comparison](../science/accuracy_cost.md).
+
+## Average complete circuits for a local occupation
+
+Return to [§1.3](https://arxiv.org/html/2401.01722v3#S1.SS3) and write the
+reverse word as $K(-h)^{-1}$. Keep the word or its reverse fixed for the
+whole shot. At fixed $T=rh$, the quadratic logarithm term from
+[§2.2](https://arxiv.org/html/2401.01722v3#S2.SS2) induces an $O(h)$
+correction to the propagator. Reversing the word changes the sign of this
+term, so averaging the two occupation expectations removes it. The
+boundary-merged palindrome from [§1.1](https://arxiv.org/html/2401.01722v3#S1.SS1)
+supplies a deterministic comparison.
+
+As a separate check, lift each path in the density expansion to the
+period-matched line. The occupied source and the measured site close a
+pair of paths, and their winding difference sets the seam phase in the
+interference term. At a real seam an odd winding has an imaginary
+amplitude product on an odd ring and makes no contribution to the
+occupation. At imaginary seams, independent averaging of the phases and
+the two orders gives the two cancellations. Work out the first
+commutator coefficients and compare the resulting costs in
+[Local occupation settings](../science/occupation_settings.md).

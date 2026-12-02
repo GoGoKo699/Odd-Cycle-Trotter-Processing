@@ -7,6 +7,7 @@
 - [Graph theorem](science/odd_cycle_transversal.md) — independent edge commutators, cycle circulation, matching symmetric construction and weighted costs.
 - [Ring theorem](science/phased_rings.md) — nearest-neighbor hopping example and lower bound valid with arbitrary endpoint conjugation.
 - [Accuracy and cost](science/accuracy_cost.md) — sharp leading error for three rounds and long-run fixed-duration resource comparison.
+- [Local occupation settings](science/occupation_settings.md) — optimal frozen order/phase settings, period-matched line comparison, and shot and round costs.
 - [Related work](references/RELATED_WORK.md) — inherited endpoint cancellation, split-order analysis and diagnostics.
 - [Learning bridge](learning/BLANES_CASAS_MURUA_BRIDGE.md) and [milestone map](learning/MILESTONES.md).
 - [Verification](verification/README.md) — reproducible finite checks for the constructions and leading errors.

@@ -2,7 +2,7 @@
 
 Consider an odd ring of $L\geq5$ sites, unit nearest-neighbor hopping, and no on-site terms. Assign a unit-modulus phase $z$ to the seam. Prepare a diagonal filling profile $p_a\in[0,1]$ and measure a single site occupation at time $T=rh$. For the line reference repeat the filling profile and the bond data with period $L$. A setting specifies the seam and a three-round word whose pulse fractions sum to one on each bond. Use that setting for all $r$ periods of a shot. The claims apply to every diagonal filling and to the local readout at a fixed site.
 
-The [joint proof and exact coefficients](https://github.com/GoGoKo699/Twist-Averaged-Quantum-Dynamics/blob/main/science/odd-ring-settings.md) give the minimum number of settings under two criteria. At fixed $T$ the averaged circuit has $O(h^2)$ weak step bias relative to the correspondingly weighted exact ring evolutions. The winding bias relative to a line with the same schedule and period-matched initialization vanishes for fewer than $2L$ hopping insertions.
+The [joint proof and exact coefficients](https://github.com/GoGoKo699/Twist-Averaged-Quantum-Dynamics/blob/eb0fd3d90ced742d7136fb9ebef2e0ac8a12d3ec/science/odd-ring-settings.md) give the minimum number of settings under two criteria. At fixed $T$ the averaged circuit has $O(h^2)$ weak step bias relative to the correspondingly weighted exact ring evolutions. The winding bias relative to a line with the same schedule and period-matched initialization vanishes for fewer than $2L$ hopping insertions.
 
 | Seam control | Minimum frozen three-round settings | Attaining choice |
 | --- | ---: | --- |
@@ -40,5 +40,7 @@ The comparison below uses $T=1$ and $r=32$. A table entry is the maximum absolut
 | Deterministic real-seam palindrome | $2.2824\times10^{-4}$ | $1.3793\times10^{-4}$ | $1.4007\times10^{-4}$ |
 
 At this step count a frozen three-round circuit uses 96 rounds and the palindrome uses 129. The palindrome's step bias is smaller in this example. At $L=7$ and $L=9$ its observed step-error coefficient is about $0.44$ of the frozen real-seam average. Comparing at a prescribed tolerance therefore requires choosing the step count for each formula. For $L=5$ the real exact-ring bias is $1.5781\times10^{-4}$ and the $+i$ exact-ring bias is $1.3152\times10^{-1}$, so increasing the number of steps alone leaves a different finite-size error in the two estimators.
+
+At $T=1$ and nine sites, a step tolerance of $10^{-4}$ is met with 58 periods and 174 rounds for the frozen real pair, or 38 periods and 153 rounds for the real palindrome. The fresh real pair meets it with 42 periods, 126 scheduled rounds, and 105.5 expected rounds after boundary merging. These numbers use the same exact real-ring step target. Its residual line bias is about $3.12\times10^{-11}$.
 
 Run [the comparison](../verification/compare_occupation_settings.py) for the step and line components at $r=16,32,64$, with optional total time, length and step-count arguments. It also includes a three-setting mixed-phase example whose neutral and first-winding derivatives cancel but whose full fixed-time weak bias is first order. The first surviving weak term can occur at ten hopping insertions on five sites.
