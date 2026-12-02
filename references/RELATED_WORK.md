@@ -1,0 +1,15 @@
+# Related work
+
+## Boundary processing and symmetric splittings
+
+- David Layden, [First-Order Trotter Error from a Second-Order Perspective](https://doi.org/10.1103/PhysRevLett.128.210501), *Physical Review Letters* 128, 210501 (2022). Equations (5)–(6) in the [open paper](https://arxiv.org/pdf/2107.08032) identify the repeated two-term Lie word with a Strang word up to endpoint pulses. The bipartite case uses the same identity after grouping each commuting color class. The cycle converse determines which native terms must be repeated when no such bipartition exists.
+- Mohsen Bagherimehrab et al., [Faster Algorithmic Quantum and Classical Simulations by Corrected Product Formulas](https://arxiv.org/html/2409.08265v3), §§2–3. Their correctors improve accuracy or order for specified formulas, primarily for two exactly simulable partitions. The recurring native count and disjoint-bond depth are the resources optimized here.
+- Sergio Blanes, Fernando Casas and Ander Murua, [Splitting methods for differential equations](https://doi.org/10.1017/S0962492923000077), *Acta Numerica* 33, 1–161 (2024). The [open version](https://arxiv.org/abs/2401.01722v3) gives the order-condition and processing background for the project's [learning bridge](../learning/BLANES_CASAS_MURUA_BRIDGE.md).
+
+## Ordering, error and resource costs
+
+- Matthew A. Lane and Dan E. Browne, [Ordering Matters: Structure, Accuracy and Gate Cost in Second-Order Suzuki Product Formulas](https://arxiv.org/abs/2505.04240), §§2–3. They explore recursive second-order formulas and compare gate costs with error. Here the lower bound covers every fixed word in the native model, and an optimized boundary-merged palindrome attains it. This is the relevant symmetric baseline.
+- Zhenning Liu et al., [Ordering-Aware Theory of Trotter Error](https://arxiv.org/abs/2610.03672), §§I and V–VI. They bound ordering-sensitive error and optimize finite-step schedules. The present ring result gives the minimum disjoint-bond depth at which second order is possible and calibrates the leading error below that depth.
+- William Maxwell et al., [Practical Estimation of Trotter Error for Hamiltonian Simulation](https://arxiv.org/abs/2606.30738). Their long-time error analysis isolates diagonal components of the Baker–Campbell–Hausdorff error. Our ring argument computes those components explicitly and uses phase-gap invariance to exclude every endpoint conjugation for one or three-round circulation patterns.
+- Johann Ostmeyer, [Optimised Trotter Decompositions for Classical and Quantum Computing](https://arxiv.org/abs/2211.02691). Transfers two-component splitting formulas to sums with several noncommuting terms and optimizes higher-order constructions. The graph lower bound here concerns the fixed native dictionary at second order.
+- Keisuke Murota, Joshua W. Dai and Bálint Koczor, [Product Formulae with Exponentially Improved Overhead](https://arxiv.org/abs/2611.37887). Their overhead improvements concern growth with order, using several step sizes. Our fixed-period lower bounds concern a single repeated word at second order.
