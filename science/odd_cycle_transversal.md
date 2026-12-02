@@ -24,7 +24,7 @@ This argument works on the recurring word after commuting pulses past compatible
 
 ## Build a shortest word
 
-Take a minimum deletion set $S$. Bipartition the rest into independent sets $A$ and $B$. Let $A_c$ be the product of coefficient-$c$ pulses of vertices in $A$, and define $B_c$ similarly. Within an independent set these pulses commute. Choose any ordering for the coefficient-$1/2$ pulses $S_{1/2}$ and use $S_{1/2}^{\mathrm{rev}}$ for the reverse order. Set
+Take a minimum deletion set $S$. Bipartition the rest into independent sets $A$ and $B$. Let $A_c$ be the product of pulses with coefficient $c$ on vertices in $A$, and define $B_c$ similarly. Within an independent set these pulses commute. Choose any ordering for the half pulses $S_{1/2}$ and use $S_{1/2}^{\mathrm{rev}}$ for the reverse order. Set
 
 ```math
 Q=S_{1/2}B_1S_{1/2}^{\mathrm{rev}},\qquad
