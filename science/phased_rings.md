@@ -37,7 +37,7 @@ If $S$ is the set of repeated bonds, $n-2|S|$ edges have once-used bonds on both
 
 ## A schedule that attains both bounds
 
-For odd $n$, remove one bond $S$. Color the remaining bond path into two matchings $A,B$. Alternate four recurring rounds $A_1,S_{1/2},B_1,S_{1/2}$ and use the two outer half rounds for matching $A$ as prescribed by the [merged symmetric word](odd_cycle_transversal.md#build-a-shortest-word). With five sites, take $S=\{0\}$, $A=\{1,3\}$ and $B=\{2,4\}$. The physical circuit for $r$ periods uses $6r+2$ native calls and $4r+1$ parallel rounds.
+For odd $n$, remove one bond $S$. Color the remaining bond path into two matchings $A,B$. Alternate four recurring rounds $A_1,S_{1/2},B_1,S_{1/2}$ and use the two outer half rounds for matching $A$ as prescribed by the [merged symmetric word](odd_cycle_transversal.md#build-a-shortest-word). With five sites, take bond 0 as the repeated bond, put bonds 1 and 3 in matching $A$, and put bonds 2 and 4 in matching $B$. The physical circuit for $r$ periods uses $6r+2$ native calls and $4r+1$ parallel rounds.
 
 For even $n$, alternate the two matchings directly and merge the half-matching boundaries. Every adjacent pair needs different rounds, so two are optimal. A one-bond-per-term word already attains the minimum call count.
 

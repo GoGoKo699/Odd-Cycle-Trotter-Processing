@@ -1,10 +1,10 @@
 # Accuracy at fixed total simulation time
 
-The [ring proof](phased_rings.md) finds the first error term that an endpoint conjugation cannot remove. Its size can also be optimized. At phase $\phi=\pi/4$ on any odd ring in the one-excitation sector, the smallest leading operator-norm error coefficient among three-round words, including arbitrary endpoint conjugations, is
+The [ring proof](phased_rings.md) finds the first error term that an endpoint conjugation cannot remove. Its size can also be optimized. Let $E_{K,P}(h)$ be the operator norm of the difference between the processed step $P(h)^{-1}K(h)P(h)$ and the target $e^{-ihH}$. At phase $\phi=\pi/4$ on any odd ring in the one-excitation sector, the smallest leading error coefficient among three-round words, including arbitrary endpoint conjugations, is
 
 ```math
 \inf_{K,P}\liminf_{h\to0^+}
-\frac{\|P(h)^{-1}K(h)P(h)-e^{-ihH}\|}{h^2}
+\frac{E_{K,P}(h)}{h^2}
 =\frac{1}{n}.
 ```
 
