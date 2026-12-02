@@ -353,11 +353,13 @@ example. The linked science pages give the exact statements and proofs.
 
 **Understanding target.** Connect exact enumeration of three-round support patterns to the parity argument. Distinguish eigenphase comparisons from operator-norm convergence measurements.
 
+For local occupation, identify the neutral and first-winding blocks in the linear response to the quadratic logarithm term. Reproduce the rank tests at five, seven and nine sites and compare with the deterministic unitary checks.
+
 **Prerequisites.** [M22](#m22-from-an-edge-commutator-to-an-eigenphase-shift), [M25](#m25-the-remaining-odd-contribution), [M26](#m26-matching-schedules-on-even-and-odd-rings), [M27](#m27-a-complete-five-bond-schedule).
 
 **Conceptual connection.** Finite checks can find a counting or sign error. The analytic argument establishes the result across the stated model.
 
-**Sources.** [Verification](../verification/README.md) · [Phased hopping rings](../science/phased_rings.md).
+**Sources.** [Verification](../verification/README.md) · [Phased hopping rings](../science/phased_rings.md) · [Local occupation settings](../science/occupation_settings.md).
 
 ### M29 Accuracy at fixed simulation time
 
@@ -365,17 +367,21 @@ example. The linked science pages give the exact statements and proofs.
 
 **Understanding target.** Combine recurring call counts with the measured or bounded error of the full repeated word. Account for endpoints and the required number of steps for each candidate.
 
+For the occupation estimator, count distinct seam and order settings, total shots, and the rounds and native calls in each shot. Compare the exact ring-to-line bias with the fixed-time step bias.
+
 **Prerequisites.** [M08](#m08-local-and-accumulated-error), [M12](#m12-the-complete-resource-question), [M19](#m19-recover-the-exact-recurring-count), [M26](#m26-matching-schedules-on-even-and-odd-rings), [M28](#m28-what-the-finite-checks-test).
 
 **Conceptual connection.** The leading error coefficient and pulse durations matter at fixed tolerance. A call-count or round-count result alone supplies neither hardware latency nor an accuracy optimum.
 
-**Sources.** [Fixed-time accuracy and cost](../science/accuracy_cost.md) · [Related work](../references/RELATED_WORK.md).
+**Sources.** [Fixed-time accuracy and cost](../science/accuracy_cost.md) · [Local occupation settings](../science/occupation_settings.md) · [Related work](../references/RELATED_WORK.md).
 
 ### M30 The complete simulation story
 
 **Central question.** How do we decide which result applies to a new device or Hamiltonian split?
 
 **Understanding target.** Identify native controls and the cost measured, decide whether the graph converse or the spectral ring proof applies, find the attaining schedule, and assess its fixed-time accuracy separately.
+
+Identify the requested output first. For a local density, compare the two real-seam orders, the four imaginary seam/order settings, and the four-round palindrome against the same line reference.
 
 **Prerequisites.** [M16](#m16-the-global-lower-bound), [M19](#m19-recover-the-exact-recurring-count), [M20](#m20-scope-of-the-graph-theorem), [M23](#m23-an-arbitrary-endpoint-conjugation), [M26](#m26-matching-schedules-on-even-and-odd-rings), [M28](#m28-what-the-finite-checks-test), [M29](#m29-accuracy-at-fixed-simulation-time).
 

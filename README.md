@@ -4,6 +4,8 @@
 
 A nearest-neighbor hopping ring makes the obstruction observable. On an odd ring at the specified hopping phase, every three-round schedule shifts a target energy gap at leading order. Endpoint conjugation preserves the gap. Four parallel rounds suffice, and the five-site construction uses six recurring pulses.
 
+For **local site occupation**, three recurring rounds can suffice with a choice of complete circuit at the start of each shot. With [Twist-Averaged-Quantum-Dynamics](https://github.com/GoGoKo699/Twist-Averaged-Quantum-Dynamics), we show that two settings at a real seam, or four when the seam is restricted to `+i` and `−i`, give second-order weak step bias and cancel winding through fewer than twice the ring length in hopping insertions. See the [settings and costs](science/occupation_settings.md).
+
 | Setting | Sharp result |
 | --- | --- |
 | Native pulse word with endpoint processing | $n+\tau_{\mathrm{odd}}(G)$ recurring calls |
@@ -19,6 +21,7 @@ Here $\tau_{\mathrm{odd}}(G)$ is the fewest vertices one must remove to leave a 
 - [Graph lower bound and shortest pulse construction](science/odd_cycle_transversal.md)
 - [Phased rings and the three-round obstruction](science/phased_rings.md)
 - [Sharp three-round error and fixed-time cost](science/accuracy_cost.md)
+- [Local occupation, seam choice and randomized schedule cost](science/occupation_settings.md)
 - [Sources and attribution](references/RELATED_WORK.md)
 
 ## Learn and reproduce
@@ -28,6 +31,7 @@ The educational anchor is Sergio Blanes, Fernando Casas and Ander Murua's *Split
 ```sh
 python -m pip install -r verification/requirements.txt
 python verification/check_processing.py
+python verification/compare_occupation_settings.py
 ```
 
 The [verification guide](verification/README.md) records the finite checks and what they cover.
